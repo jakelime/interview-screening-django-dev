@@ -92,8 +92,6 @@ Here is a printable scoring rubric for your screening round. This is designed to
 - **26 - 39:** **Mid-Level.** (Can build features independently but needs code review on architecture).
 - **40 - 50:** **Senior.** (Can lead the architecture of your EngineStream/Envis modules and handle scaling).
 
-**Next Step:** Would you like me to write a **coding challenge** (e.g., a small "take-home" assignment) relevant to your ERP system that they can do in 1-2 hours?
-
 For a mid-to-senior role, you want to avoid asking them to recite definitions (e.g., "What is the Singleton pattern?"). Instead, present a **scenario** and see if they reach for the right pattern to solve it.
 
 Here are 6 general coding questions focused on design patterns, tailored for a Python/Web environment.
